@@ -1,0 +1,4 @@
+{
+    "command": "PORT=<port> HOST=<host> BROWSER=none npm start",
+    "working_directory": "/home/kavia/workspace/code-generation/tic-tac-toe-classic-233624-233644/tic_tac_toe_frontend"
+}
